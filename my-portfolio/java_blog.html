@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Java Blog</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+	<header>
+	<h1 class="titlebg">一か月のJava研修を通して学んだこと</h1>
+	<nav>
+		<ul class="javablognav">
+		<li><a href="index.html">HOME</a></li>
+		<li><a href="blog.html">BLOG</a></li>
+	</ul>
+	</nav>
+	<search>
+		<form action="./search/">
+			<input type="search" id="search" name="q"/>
+			<button>検索</button>
+		</form>
+	</search>
+	</header>
+	<aside>
+		<h2>カテゴリー</h2>
+		<ul>
+			<li><a href="#forExplain">for文について</a></li>
+			<li><a href="#ifExplain">if文について</a></li>
+		</ul>
+	</aside>
+	<div id="forExplain">
+		<h3>for文について</h3>
+		<p>
+			for文とは、同じ処理を繰り返し実行するための構文です。
+			主に「何回繰り返すか」が決まっている場合に使用されます。<br>
+			Javaでは、繰り返し回数を管理するための変数を用いて、条件を満たしている間だけ処理を実行します。
+			例えば、数字を1から10まで表示したり、同じメッセージを複数回出力したりする際に利用されます。<br>
+			for文は、「初期化」「条件式」「増減式」の3つで構成されています。<br>
+			<ul>
+				<li>初期化：繰り返しに使う変数を準備する</li>
+				<li>条件式：繰り返しを続ける条件を指定する</li>
+				<li>増減式：繰り返しごとに変数を増減させる</li>
+			</ul>
+			<img src="images/flowcharto_for.png" height="500" width="400" alt="for文フローチャート"><br>
+			条件式が true の間は処理が繰り返され、false になると繰り返しが終了します。<br>
+			このように、for文は繰り返し処理を簡潔に記述できるため、Javaプログラミングで頻繁に使用される重要な構文です。
+		</p>
+	</div>
+	<div id="ifExplain">
+		<h3>if文について</h3>
+		<p>if文とは、条件によって実行する処理を分岐させるための構文です。<br>
+			「もし○○ならこの処理を行う」という判断をプログラムにさせることができます。<br>
+			Javaでは、条件式が true（真）の場合にのみ、if文の中の処理が実行されます。逆に、条件式が false（偽）の場合は処理が実行されません。<br>
+			例えば、「点数が60点以上なら合格と表示する」といった条件判断に利用されます。このように、入力された値や状況に応じて異なる処理を行える点がif文の特徴です。<br>
+			また、elseを組み合わせることで、「条件に当てはまらなかった場合の処理」も記述できます。さらに、else ifを使うことで複数の条件を順番に判定することも可能です。<br>
+			if文は、ログイン判定や入力チェック、ゲームの条件分岐など、多くのプログラムで使用される非常に重要な基本構文です。<br>
+			<img src="images/flowcharto_if.png" height="500" width="400" alt="if文のフローチャート"></p>
+	</div>
+	
+</body>
+</html>
